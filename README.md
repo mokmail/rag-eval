@@ -2,6 +2,8 @@
 
 Compare retrieval methods, inspect citations and track token usage and latency across runs. Includes a synthetic churn pilot and separate lexical, dense and hybrid baselines for imported extractive QA.
 
+[Read the architecture guide (PDF, 6 pages)](docs/RAG-Architecture.pdf) for diagrams of the four churn retrieval methods, a worked example and measured benchmark results.
+
 ## Start the dashboard
 
 Install uv and start Ollama, then run from the project root:
