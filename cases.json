@@ -1,0 +1,4 @@
+{
+"facts":{"D1":["Atlas","2026-Q3","customer",4],"D2":["Atlas","2026-Q3","gross revenue",8],"D3":["Atlas","2026-Q3","net revenue",5],"D4":["Birch","2026-Q3","customer",6.1],"D5":["Birch","2026-Q3","gross revenue",7],"D6":["Atlas","2025-Q3","customer",9],"D7":["Atlas","2026-Q2","customer",3],"D8":["Cedar","2026-Q3","gross revenue",4.2],"D9":["Birch","2026-Q2","customer",5.5]},
+"tests":[["Atlas customer churn in 2026-Q3?",[4],["D1"]],["Atlas gross revenue churn in 2026-Q3?",[8],["D2"]],["Atlas net revenue churn in 2026-Q3?",[5],["D3"]],["Compare Atlas and Birch customer churn in 2026-Q3 in that order.",[4,6.1],["D1","D4"]],["Atlas churn in 2026-Q3?","clarify",[]],["Atlas customer churn in Q3?","clarify",[]],["Cedar customer churn in 2026-Q3?","missing",[]],["Atlas logo churn in 2025-Q3?",[9],["D6"]],["Compare Birch and Atlas gross revenue churn in 2026-Q3 in that order.",[7,8],["D5","D2"]],["Birch customer churn in 2026-Q2?",[5.5],["D9"]]]
+}
